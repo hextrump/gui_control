@@ -1,0 +1,28 @@
+[config]
+name = "set_mouse"
+description = "Control Windows mouse from WSL2 with screenshot feedback"
+version = "1.0.0"
+
+[settings]
+# How to invoke this skill
+invocation_name = "set_mouse"
+
+# Skill capabilities
+capabilities = [
+    "mouse_control",
+    "screenshot",
+]
+
+[dependencies]
+# What needs to be installed
+windows = ["pyautogui", "flask", "pillow"]
+wsl2 = ["requests", "pillow"]
+
+[commands]
+# Skill commands available to Claude
+commands = [
+    "screenshot",
+    "move_mouse",
+    "click",
+    "drag",
+]
